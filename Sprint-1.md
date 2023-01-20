@@ -11,10 +11,10 @@ Membros do grupo:
 
 ## Funcionalidades e Regras de Negócio
 
-**Funcionalidade**: Criar novo usuário
-
-**Regras de negócio**:
-- Teste
+- **Criar novo questionário**
+  - Somente o coordenador pode adicionar um questionário 
+  - Todos os campos devem ser preenchidos antes de enviar o questionário
+  - Perguntas podem ser adicionadas e excluidas
 
 ## Responsáveis por cada funcionalidade
 - Pedro Henrique 
